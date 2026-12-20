@@ -4,7 +4,7 @@ import time as t
 import math
 import argparse
 
-__version__ = "1.0.0"
+__version__ = "2.0.0"
 
 # Custom Commands
 
@@ -62,85 +62,82 @@ def reverse_text(text):
     return text[::-1]
 
 # Shape Functions
-
-class shape:
-
-    def triangle(self, height):
-        n = height
-        for i in range(1, n + 1):
-            print(' ' * (n - i) + '* ' * i)
+def triangle(self, height):
+    n = height
+    for i in range(1, n + 1):
+        print(' ' * (n - i) + '* ' * i)
     
-    def inverted_triangle(self, size):
-        for i in range(size - 1, 0, -1):
-            print(" " * (size - i) + "* " * i)
-    
-    def right_triangle(self, rows):
-        for i in range(1, rows + 1):
-            print("* " * i)
+def inverted_triangle(self, size):
+    for i in range(size - 1, 0, -1):
+        print(" " * (size - i) + "* " * i)
 
-    def inverted_right_triangle(self, rows):
-        for i in range(rows, 0, -1):
-            print("* " * i)
-    
-    def left_triangle(self, num):
-        for i in range(1, num + 1):
-            print("  " * (num - i) + "* " * i)
-    
-    def inverted_left_triangle(self, num):
-        for i in range(num, 0, -1):
-            print("  " * (num - i) + "* " * i)
-    
-    def diamond(self, num):
-        # Top half
-        for i in range(1, num + 1):
-            print(" " * (num - i) + "* " * i)
+def right_triangle(self, rows):
+    for i in range(1, rows + 1):
+        print("* " * i)
 
-        # Bottom half
-        for i in range(num - 1, 0, -1):
-            print(" " * (num - i) + "* " * i)
+def inverted_right_triangle(self, rows):
+    for i in range(rows, 0, -1):
+        print("* " * i)
 
-    def square(self, num):
-        for i in range(num):
-            print("* " * num)
+def left_triangle(self, num):
+    for i in range(1, num + 1):
+        print("  " * (num - i) + "* " * i)
 
-    def rectangle(self, height, length):
-        for i in range(height):
-            for j in range(length):
-                print("* ", end='')
-            print()
+def inverted_left_triangle(self, num):
+    for i in range(num, 0, -1):
+        print("  " * (num - i) + "* " * i)
     
-    def circle(self, radius):
-        aspect_ratio_correction = 2.0
-        for y in range(-radius, radius + 1):
-            for x in range(int(-radius * aspect_ratio_correction), int(radius * aspect_ratio_correction) + 1):
-                dist = math.sqrt((x / aspect_ratio_correction)**2 + y**2)
-                
-                if dist < radius + 0.5:
-                    print("*", end="")
-                else:
-                    print(" ", end="")
-            print()
-    
-    def hollow_circle(self, radius):
-        aspect_ratio_correction = 2.0 
-        for y in range(-radius, radius + 1):
-            for x in range(int(-radius * aspect_ratio_correction), int(radius * aspect_ratio_correction) + 1):
-                dist = math.sqrt((x / aspect_ratio_correction)**2 + y**2)
-                
-                if radius - 0.5 < dist < radius + 0.5:
-                    print("*", end="")
-                else:
-                    print(" ", end="")
-            print()
+def diamond(self, num):
+    # Top half
+    for i in range(1, num + 1):
+        print(" " * (num - i) + "* " * i)
 
-    def heart(self):
-        for row  in range(6):
-            for col in range(7):
-                if (row == 0 and col%3 != 0) or (row == 1 and col%3 == 0) or (row-col == 2) or (row+col == 8):
-                    print("*", end="")
-                else:
-                    print(" ", end="")
-            print()
+    # Bottom half
+    for i in range(num - 1, 0, -1):
+        print(" " * (num - i) + "* " * i)
+
+def square(self, num):
+    for i in range(num):
+        print("* " * num)
+
+def rectangle(self, height, length):
+    for i in range(height):
+        for j in range(length):
+            print("* ", end='')
+        print()
+
+def circle(self, radius):
+    aspect_ratio_correction = 2.0
+    for y in range(-radius, radius + 1):
+        for x in range(int(-radius * aspect_ratio_correction), int(radius * aspect_ratio_correction) + 1):
+            dist = math.sqrt((x / aspect_ratio_correction)**2 + y**2)
+
+            if dist < radius + 0.5:
+                print("*", end="")
+            else:
+                print(" ", end="")
+        print()
+    
+def hollow_circle(self, radius):
+    aspect_ratio_correction = 2.0
+    for y in range(-radius, radius + 1):
+        for x in range(int(-radius * aspect_ratio_correction), int(radius * aspect_ratio_correction) + 1):
+            dist = math.sqrt((x / aspect_ratio_correction)**2 + y**2)
+
+            if radius - 0.5 < dist < radius + 0.5:
+                print("*", end="")
+            else:
+                print(" ", end="")
+        print()
+
+def heart(self):
+    for row  in range(6):
+        for col in range(7):
+            if (row == 0 and col%3 != 0) or (row == 1 and col%3 == 0) or (row-col == 2) or (row+col == 8):
+                print("*", end="")
+            else:
+                print(" ", end="")
+        print()
 
 # Easter Eggs
 

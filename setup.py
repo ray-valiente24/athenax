@@ -5,7 +5,7 @@ with open("README.md", "r", encoding="utf-8") as f:
 
 setup(
     name="athenax",
-    version="1.0.0",
+    version="2.0.0",
     author="Pizeltray Studios",
     packages=find_packages(),
     python_requires=">=3.9",

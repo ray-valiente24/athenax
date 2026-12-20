@@ -18,7 +18,7 @@ Check the installed version from your terminal:
 athenax -version
 ```
 
-`athenax --version` is also supported and prints `athenax 1.0.0`.
+`athenax --version` is also supported and prints `athenax 2.0.0`.
 
 ## Quick Start
 
@@ -61,7 +61,7 @@ s.heart()
 
 ### Shapes (`athenax.shape`)
 
-Create an instance (`s = athenax.shape()`) to draw ASCII-art shapes using `*`:
+Import athenax as (`s`) to draw ASCII-art shapes using `*`:
 
 - `s.triangle(height)` — Centered pyramid.
 - `s.inverted_triangle(size)` — Upside-down centered pyramid (`size - 1` rows).
