@@ -1,4 +1,4 @@
-# athenax
+# AthenaX
 
 A lightweight, beginner-friendly Python helper module featuring terminal print shortcuts, date and time formatters, a simple Tkinter window helper, a countdown timer, and ASCII-art shape drawing.
 
@@ -18,7 +18,7 @@ Check the installed version from your terminal:
 athenax -version
 ```
 
-`athenax --version` is also supported and prints `athenax 0.1.0`.
+`athenax --version` is also supported and prints `athenax 1.0.0`.
 
 ## Quick Start
 

@@ -4,7 +4,7 @@ import time as t
 import math
 import argparse
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
 
 # Custom Commands
 
@@ -17,6 +17,7 @@ def cli():
         version=f"athenax {__version__}",
     )
     parser.parse_args()
+
 
 # Basic Functions
 

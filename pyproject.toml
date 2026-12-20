@@ -4,18 +4,21 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "athenax"
-version = "0.1.0"
+version = "1.0.0"
 description = "A shortcut Python utility library for shapes."
 readme = "README.md"
 requires-python = ">=3.9"
 authors = [
     { name = "Pizeltray Studios" }
 ]
-
 dependencies = []
 
+[project.urls]
+Repository = "https://github.com/ray-valiente24/athenax"
+
 [project.scripts]
-altray-hello = "altray:hello"
+athenax = "athenax:cli"
 
 [tool.setuptools.packages.find]
 where = ["."]
+include = ["athenax*"]
