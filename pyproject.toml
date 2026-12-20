@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "athenax"
+version = "0.1.0"
+description = "A shortcut Python utility library for shapes."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Pizeltray Studios" }
+]
+
+dependencies = []
+
+[project.scripts]
+altray-hello = "altray:hello"
+
+[tool.setuptools.packages.find]
+where = ["."]
